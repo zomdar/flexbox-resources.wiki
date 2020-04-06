@@ -25,4 +25,5 @@
 * pro tips...
   * you want to use margin and padding (i guess just more firm values vs flex...its more concrete controls) when 
     you want need to be more exact  
-* 
+* flexbox grid is just a way of using flexbox to practically set up a grid system
+
