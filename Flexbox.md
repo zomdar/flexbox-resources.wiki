@@ -19,3 +19,10 @@
   * `flex-grow` how fast a box expands
   * `flex-shrink` how fast a box shrinks
   * `flex-basis` "width"...but use percentages or relative measures 
+
+### Flexbox Grid
+* bootstrap 4 is written in a flexbox grid
+* pro tips...
+  * you want to use margin and padding (i guess just more firm values vs flex...its more concrete controls) when 
+    you want need to be more exact  
+* 
